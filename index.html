@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agro Sustentável</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Fonte -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>AgroFuturo</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#tecnologias">Tecnologias</a>
+      <a href="#simulador">Simulador</a>
+      <a href="#impacto">Impacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <h2>Produzir mais, preservando o amanhã</h2>
+    <p>Veja como a tecnologia transforma o agro de forma sustentável.</p>
+    <button onclick="scrollToSection('simulador')">Explorar</button>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <h2>O Desafio</h2>
+    <p>
+      A produção agrícola precisa crescer, mas sem prejudicar o meio ambiente.
+      A tecnologia surge como solução para equilibrar produtividade e sustentabilidade.
+    </p>
+  </section>
+
+  <!-- TECNOLOGIAS -->
+  <section id="tecnologias">
+    <h2>Tecnologias no Agro</h2>
+
+    <div class="card">
+      <h3>Irrigação Inteligente</h3>
+      <p>Uso eficiente da água com sensores no solo.</p>
+    </div>
+
+    <div class="card">
+      <h3>Drones</h3>
+      <p>Monitoramento de pragas e falhas na plantação.</p>
+    </div>
+
+    <div class="card">
+      <h3>Agricultura de Precisão</h3>
+      <p>Aplicação exata de insumos, reduzindo desperdícios.</p>
+    </div>
+  </section>
+
+  <!-- SIMULADOR -->
+  <section id="simulador">
+    <h2>Simulador</h2>
+
+    <label>Uso de tecnologia:</label>
+    <select id="tecnologia">
+      <option value="baixo">Baixo</option>
+      <option value="medio">Médio</option>
+      <option value="alto">Alto</option>
+    </select>
+
+    <button onclick="simular()">Simular</button>
+
+    <div id="resultado"></div>
+  </section>
+
+  <!-- IMPACTO -->
+  <section id="impacto">
+    <h2>Impacto</h2>
+    <p>Decisões inteligentes podem aumentar a produção e reduzir danos ambientais.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 - Projeto Agro Sustentável</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>

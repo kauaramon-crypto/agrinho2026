@@ -1,0 +1,169 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* CORES */
+  :root {
+    --verde: #2e7d32;
+    --verde-claro: #66bb6a;
+    --marrom: #8d6e63;
+    --azul: #4fc3f7;
+    --cinza: #f5f5f5;
+    --texto: #333;
+  }
+  
+  /* BODY */
+  body {
+    background-color: white;
+    color: var(--texto);
+    line-height: 1.6;
+  }
+  
+  /* HEADER */
+  header {
+    background: var(--verde);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+  }
+  
+  header h1 {
+    font-size: 24px;
+  }
+  
+  nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  /* HERO */
+  #hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  
+  #hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+  
+  #hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  #hero button {
+    padding: 12px 25px;
+    border: none;
+    background: var(--verde-claro);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+  }
+  
+  #hero button:hover {
+    background: var(--verde);
+  }
+  
+  /* SEÇÕES */
+  section {
+    padding: 60px 30px;
+    text-align: center;
+  }
+  
+  section h2 {
+    margin-bottom: 20px;
+    color: var(--verde);
+  }
+  
+  /* TECNOLOGIAS */
+  #tecnologias {
+    background: var(--cinza);
+  }
+  
+  .card {
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    display: inline-block;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* SIMULADOR */
+  #simulador select,
+  #simulador button {
+    padding: 10px;
+    margin: 10px;
+    font-size: 16px;
+  }
+  
+  #resultado {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  /* IMPACTO */
+  #impacto {
+    background: var(--verde-claro);
+    color: white;
+  }
+  
+  /* FOOTER */
+  footer {
+    background: var(--marrom);
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  /* RESPONSIVO */
+  @media (max-width: 768px) {
+    #hero h2 {
+      font-size: 28px;
+    }
+  
+    .card {
+      width: 90%;
+    }
+  
+    header {
+      flex-direction: column;
+    }
+  
+    nav {
+      margin-top: 10px;
+    }
+  }
